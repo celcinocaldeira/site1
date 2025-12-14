@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Celcino Caldeira — Tecnologia em Análise e Desenvolvimento de Sistemas. Conhecimento em IA e Análise de Dados." />
+  <title>Celcino Caldeira — Portfólio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    /* Melhorias sutis de rolagem e seleção */
+    ::selection { background: rgba(99, 102, 241, .25); }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(2, 6, 23, .10); }
+    .glass { background: rgba(255,255,255,.7); backdrop-filter: blur(10px); }
+    .dark .glass { background: rgba(2,6,23,.55); }
+    .fade-in { animation: fadeIn .35s ease-out both; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .no-scrollbar::-webkit-scrollbar { width: 0px; height: 0px; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-indigo-50 via-white to-white text-slate-900 dark:from-slate-950 dark:via-slate-950 dark:to-slate-950 dark:text-slate-100">
+
+  <!-- Top bar -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/70 bg-white/70 backdrop-blur dark:border-slate-800/70 dark:bg-slate-950/60">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
+      <a href="#inicio" class="flex items-center gap-3">
+        <div class="grid h-10 w-10 place-items-center rounded-xl bg-indigo-600 text-white font-semibold">CC</div>
+        <div class="leading-tight">
+          <div class="font-semibold">Celcino Caldeira</div>
+          <div class="text-xs text-slate-600 dark:text-slate-400">ADS • IA • Análise de Dados</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm md:flex">
+        <a class="text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white" href="#sobre">Sobre</a>
+        <a class="text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white" href="#habilidades">Habilidades</a>
+        <a class="text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white" href="#projetos">Projetos</a>
+        <a class="text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white" href="#contato">Contato</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="themeBtn" class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900" aria-label="Alternar tema">
+          <span id="themeIcon" class="text-base">◐</span>
+          <span class="hidden sm:inline">Tema</span>
+        </button>
+        <button id="openAgentTop" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-3 py-2 text-sm font-semibold text-white hover:bg-indigo-500">
+          <span>Agente</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio" class="mx-auto max-w-6xl px-4">
+
+    <!-- Hero -->
+    <section class="grid gap-10 py-14 md:grid-cols-2 md:items-center">
+      <div class="fade-in">
+        <p class="inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-3 py-1 text-xs font-medium text-indigo-700 dark:border-indigo-900/60 dark:bg-indigo-950/40 dark:text-indigo-200">
+          <span class="h-2 w-2 rounded-full bg-indigo-600"></span>
+          Disponível para oportunidades • Estágio / Júnior
+        </p>
+        <h1 class="mt-4 text-4xl font-semibold tracking-tight md:text-5xl">
+          Portfólio de <span class="text-indigo-600">Celcino Caldeira</span>
+        </h1>
+        <p class="mt-4 text-lg text-slate-700 dark:text-slate-300">
+          Sou formado no <span class="font-medium">Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas</span>.
+          Tenho conhecimento em <span class="font-medium">Inteligência Artificial</span> e <span class="font-medium">Análise de Dados</span>, com foco em resolver problemas com soluções práticas, claras e mensuráveis.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#projetos" class="inline-flex items-center justify-center rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">
+            Ver projetos
+          </a>
+          <button id="openAgentHero" class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900">
+            Conversar com o Agente
+          </button>
+          <button id="copyPitch" class="inline-flex items-center justify-center rounded-xl border border-indigo-200 bg-indigo-50 px-4 py-2.5 text-sm font-semibold text-indigo-700 hover:bg-indigo-100 dark:border-indigo-900/60 dark:bg-indigo-950/40 dark:text-indigo-200 dark:hover:bg-indigo-950/65">
+            Copiar pitch (30s)
+          </button>
+        </div>
+
+        <div class="mt-6 grid gap-3 sm:grid-cols-3">
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-950">
+            <div class="text-xs text-slate-500 dark:text-slate-400">Foco</div>
+            <div class="mt-1 font-semibold">IA aplicada</div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-950">
+            <div class="text-xs text-slate-500 dark:text-slate-400">Foco</div>
+            <div class="mt-1 font-semibold">Análise de dados</div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-950">
+            <div class="text-xs text-slate-500 dark:text-slate-400">Base</div>
+            <div class="mt-1 font-semibold">Desenvolvimento</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fade-in">
+        <div class="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-soft dark:border-slate-800 dark:bg-slate-950">
+          <div class="absolute -right-24 -top-24 h-64 w-64 rounded-full bg-indigo-200 blur-3xl dark:bg-indigo-900/40"></div>
+          <div class="absolute -left-24 -bottom-24 h-64 w-64 rounded-full bg-sky-200 blur-3xl dark:bg-sky-900/30"></div>
+
+          <div class="relative">
+            <div class="flex items-center gap-4">
+              <div class="grid h-14 w-14 place-items-center rounded-2xl bg-indigo-600 text-white text-xl font-semibold">CC</div>
+              <div>
+                <div class="text-sm text-slate-600 dark:text-slate-400">Resumo rápido</div>
+                <div class="text-xl font-semibold">Perfil & Diferenciais</div>
+              </div>
+            </div>
+
+            <ul class="mt-5 space-y-3 text-sm text-slate-700 dark:text-slate-300">
+              <li class="flex gap-3"><span class="mt-0.5">✓</span><span><span class="font-medium">Formação</span>: Análise e Desenvolvimento de Sistemas (Tecnólogo).</span></li>
+              <li class="flex gap-3"><span class="mt-0.5">✓</span><span><span class="font-medium">Dados</span>: exploração, limpeza, métricas e visualização.</span></li>
+              <li class="flex gap-3"><span class="mt-0.5">✓</span><span><span class="font-medium">IA</span>: conceitos de modelos, automações e uso responsável.</span></li>
+              <li class="flex gap-3"><span class="mt-0.5">✓</span><span><span class="font-medium">Entrega</span>: projetos bem documentados e comunicação clara.</span></li>
+            </ul>
+
+            <div class="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-700 dark:border-slate-800 dark:bg-slate-900/40 dark:text-slate-200">
+              <div class="font-semibold">Use o Agente de Portfólio</div>
+              <div class="mt-1 text-slate-600 dark:text-slate-300">
+                Pergunte sobre habilidades, projetos, formação ou peça um resumo em 3 linhas.
+              </div>
+              <div class="mt-3 flex flex-wrap gap-2">
+                <button class="agent-chip rounded-full bg-white px-3 py-1 text-xs font-medium hover:bg-slate-100 dark:bg-slate-950 dark:hover:bg-slate-900" data-q="Quais são suas habilidades principais?">Habilidades</button>
+                <button class="agent-chip rounded-full bg-white px-3 py-1 text-xs font-medium hover:bg-slate-100 dark:bg-slate-950 dark:hover:bg-slate-900" data-q="Me mostre seus projetos">Projetos</button>
+                <button class="agent-chip rounded-full bg-white px-3 py-1 text-xs font-medium hover:bg-slate-100 dark:bg-slate-950 dark:hover:bg-slate-900" data-q="Faça um resumo em 3 linhas">Resumo</button>
+                <button class="agent-chip rounded-full bg-white px-3 py-1 text-xs font-medium hover:bg-slate-100 dark:bg-slate-950 dark:hover:bg-slate-900" data-q="Como posso entrar em contato?">Contato</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="py-14">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="text-2xl font-semibold tracking-tight">Sobre</h2>
+          <p class="mt-2 text-slate-700 dark:text-slate-300">Uma visão objetiva do meu perfil e do que busco construir.</p>
+        </div>
+      </div>
+
+      <div class="mt-6 grid gap-6 md:grid-cols-3">
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+          <div class="text-sm font-semibold">Quem sou</div>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">
+            Profissional em início de carreira com base sólida em desenvolvimento de sistemas e interesse prático em soluções de IA e dados.
+          </p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+          <div class="text-sm font-semibold">Como trabalho</div>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">
+            Busco clareza: entendimento do problema, definição de métricas, organização do pipeline (dados → lógica → entrega) e documentação.
+          </p>
+        </div>
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+          <div class="text-sm font-semibold">Objetivo</div>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">
+            Atuar com desenvolvimento e análise de dados, evoluindo em IA aplicada (automação, modelos preditivos, recomendação e assistentes).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="py-14">
+      <h2 class="text-2xl font-semibold tracking-tight">Habilidades</h2>
+      <p class="mt-2 text-slate-700 dark:text-slate-300">Um mapa do que eu já domino e do que estou aprofundando.</p>
+
+      <div class="mt-6 grid gap-6 lg:grid-cols-3">
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+          <div class="flex items-center justify-between">
+            <div class="font-semibold">Inteligência Artificial</div>
+            <span class="rounded-full bg-indigo-50 px-2 py-1 text-xs font-semibold text-indigo-700 dark:bg-indigo-950/40 dark:text-indigo-200">IA</span>
+          </div>
+          <ul class="mt-3 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+            <li>• Conceitos de ML, classificação/regressão e avaliação</li>
+            <li>• Automação e integração de ferramentas</li>
+            <li>• Boas práticas e uso responsável</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+          <div class="flex items-center justify-between">
+            <div class="font-semibold">Análise de Dados</div>
+            <span class="rounded-full bg-sky-50 px-2 py-1 text-xs font-semibold text-sky-700 dark:bg-sky-950/40 dark:text-sky-200">Dados</span>
+          </div>
+          <ul class="mt-3 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+            <li>• Limpeza, preparação e exploração (EDA)</li>
+            <li>• Métricas, KPIs e insights para decisão</li>
+            <li>• Visualização e storytelling de dados</li>
+          </ul>
+        </div>
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+          <div class="flex items-center justify-between">
+            <div class="font-semibold">Desenvolvimento</div>
+            <span class="rounded-full bg-emerald-50 px-2 py-1 text-xs font-semibold text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-200">Dev</span>
+          </div>
+          <ul class="mt-3 space-y-2 text-sm text-slate-700 dark:text-slate-300">
+            <li>• Lógica de programação e APIs</li>
+            <li>• Front-end com HTML/CSS/JS</li>
+            <li>• Integração com banco de dados e SQL</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-6 rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="font-semibold">Stack (personalizável)</div>
+            <div class="mt-1 text-sm text-slate-600 dark:text-slate-400">Edite os itens conforme seus conhecimentos reais (o Agente também usa essa lista).</div>
+          </div>
+          <button id="editStackBtn" class="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-semibold hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900">Editar stack</button>
+        </div>
+        <div id="stackBadges" class="mt-4 flex flex-wrap gap-2"></div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="py-14">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <h2 class="text-2xl font-semibold tracking-tight">Projetos</h2>
+          <p class="mt-2 text-slate-700 dark:text-slate-300">Modelos de projetos para você substituir pelos seus (com link e descrição).</p>
+        </div>
+        <button id="addProjectBtn" class="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500">Adicionar projeto</button>
+      </div>
+
+      <div id="projectsGrid" class="mt-6 grid gap-6 md:grid-cols-2"></div>
+
+      <div class="mt-6 rounded-3xl border border-slate-200 bg-slate-50 p-6 text-sm text-slate-700 dark:border-slate-800 dark:bg-slate-900/40 dark:text-slate-200">
+        <div class="font-semibold">Dica</div>
+        <p class="mt-1 text-slate-600 dark:text-slate-300">
+          Inclua: problema → abordagem → ferramentas → resultado (métrica). O Agente consegue “vender” melhor seus projetos quando os resultados estão claros.
+        </p>
+      </div>
+    </section>
+
+    <!-- Formação -->
+    <section class="py-14">
+      <h2 class="text-2xl font-semibold tracking-tight">Formação</h2>
+      <div class="mt-6 rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div>
+            <div class="text-sm text-slate-500 dark:text-slate-400">Curso Superior de Tecnologia</div>
+            <div class="mt-1 text-lg font-semibold">Análise e Desenvolvimento de Sistemas</div>
+            <div class="mt-2 text-sm text-slate-700 dark:text-slate-300">
+              Base em engenharia de software, algoritmos, banco de dados e construção de aplicações.
+            </div>
+          </div>
+          <div class="text-sm text-slate-500 dark:text-slate-400">Tecnólogo</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-14">
+      <h2 class="text-2xl font-semibold tracking-tight">Contato</h2>
+      <p class="mt-2 text-slate-700 dark:text-slate-300">Envie uma mensagem rápida (gera um e-mail) ou copie o texto pronto.</p>
+
+      <div class="mt-6 grid gap-6 lg:grid-cols-2">
+        <form id="contactForm" class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+          <div class="grid gap-4">
+            <div>
+              <label class="text-sm font-medium" for="nome">Nome</label>
+              <input id="nome" name="nome" class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-indigo-100 dark:border-slate-800 dark:bg-slate-950 dark:focus:ring-indigo-950" placeholder="Seu nome" />
+            </div>
+            <div>
+              <label class="text-sm font-medium" for="email">E-mail</label>
+              <input id="email" name="email" type="email" class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-indigo-100 dark:border-slate-800 dark:bg-slate-950 dark:focus:ring-indigo-950" placeholder="seuemail@exemplo.com" />
+            </div>
+            <div>
+              <label class="text-sm font-medium" for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-indigo-100 dark:border-slate-800 dark:bg-slate-950 dark:focus:ring-indigo-950" placeholder="Escreva sua mensagem..."></textarea>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button class="rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200" type="submit">
+                Gerar e-mail
+              </button>
+              <button id="copyContact" class="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900" type="button">
+                Copiar mensagem
+              </button>
+            </div>
+            <p id="contactHint" class="text-xs text-slate-500 dark:text-slate-400"></p>
+          </div>
+        </form>
+
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+          <div class="font-semibold">Mensagem pronta</div>
+          <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">Use este texto para apresentar o Celcino em processos seletivos ou networking.</p>
+          <div class="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-700 dark:border-slate-800 dark:bg-slate-900/40 dark:text-slate-200">
+            <p id="readyText"></p>
+          </div>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <button id="copyReadyText" class="rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500">Copiar texto pronto</button>
+            <button id="askAgentForEmail" class="rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900">Pedir ao Agente uma versão</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-10 text-center text-sm text-slate-500 dark:text-slate-400">
+      <p>© <span id="year"></span> Celcino Caldeira • Portfólio com Agente local (sem enviar dados para servidores).</p>
+    </footer>
+  </main>
+
+  <!-- Floating Agent Button -->
+  <button id="agentFab" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-2xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white shadow-soft hover:bg-indigo-500">
+    <span aria-hidden="true">✦</span>
+    <span>Agente</span>
+  </button>
+
+  <!-- Agent Drawer -->
+  <div id="agentOverlay" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-slate-950/40" data-close="true"></div>
+
+    <aside class="absolute right-0 top-0 h-full w-full max-w-md border-l border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
+      <div class="flex h-full flex-col">
+        <div class="flex items-center justify-between border-b border-slate-200 px-4 py-3 dark:border-slate-800">
+          <div>
+            <div class="text-sm font-semibold">Agente de Portfólio</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400">Pergunte sobre o perfil do Celcino</div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="agentReset" class="rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900">Reset</button>
+            <button id="agentClose" class="rounded-xl bg-slate-900 px-3 py-2 text-xs font-semibold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200">Fechar</button>
+          </div>
+        </div>
+
+        <div class="px-4 pt-3">
+          <div class="flex flex-wrap gap-2">
+            <button class="agent-chip rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900" data-q="Me dê um resumo em 3 linhas">Resumo</button>
+            <button class="agent-chip rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900" data-q="Quais são as habilidades em IA e dados?">IA e Dados</button>
+            <button class="agent-chip rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900" data-q="Liste os projetos com descrição curta">Projetos</button>
+            <button class="agent-chip rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900" data-q="Crie um e-mail curto para vaga júnior">E-mail</button>
+          </div>
+        </div>
+
+        <div id="agentMessages" class="no-scrollbar flex-1 overflow-auto px-4 py-4"></div>
+
+        <div class="border-t border-slate-200 p-3 dark:border-slate-800">
+          <form id="agentForm" class="flex gap-2">
+            <input id="agentInput" class="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-indigo-100 dark:border-slate-800 dark:bg-slate-950 dark:focus:ring-indigo-950" placeholder="Ex.: Quais são suas principais habilidades?" autocomplete="off" />
+            <button class="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500" type="submit">Enviar</button>
+          </form>
+          <div class="mt-2 text-xs text-slate-500 dark:text-slate-400">
+            Dica: digite “resumo”, “habilidades”, “projetos”, “formação” ou “contato”.
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Modal: Edit Stack -->
+  <div id="stackModal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-slate-950/40" data-close="true"></div>
+    <div class="absolute left-1/2 top-1/2 w-[min(680px,92vw)] -translate-x-1/2 -translate-y-1/2 rounded-3xl border border-slate-200 bg-white p-5 shadow-soft dark:border-slate-800 dark:bg-slate-950">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <div class="text-lg font-semibold">Editar stack</div>
+          <div class="mt-1 text-sm text-slate-600 dark:text-slate-400">Separe por vírgulas. Ex.: Python, SQL, Power BI</div>
+        </div>
+        <button class="rounded-xl bg-slate-900 px-3 py-2 text-xs font-semibold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200" data-close="true">Fechar</button>
+      </div>
+      <textarea id="stackTextarea" rows="4" class="mt-4 w-full rounded-2xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-indigo-100 dark:border-slate-800 dark:bg-slate-950 dark:focus:ring-indigo-950"></textarea>
+      <div class="mt-4 flex flex-wrap justify-end gap-2">
+        <button id="stackReset" class="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-semibold hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900">Restaurar padrão</button>
+        <button id="stackSave" class="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500">Salvar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Add Project -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-slate-950/40" data-close="true"></div>
+    <div class="absolute left-1/2 top-1/2 w-[min(720px,92vw)] -translate-x-1/2 -translate-y-1/2 rounded-3xl border border-slate-200 bg-white p-5 shadow-soft dark:border-slate-800 dark:bg-slate-950">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <div class="text-lg font-semibold">Adicionar/editar projeto</div>
+          <div class="mt-1 text-sm text-slate-600 dark:text-slate-400">Esses dados ficam no seu navegador (localStorage).</div>
+        </div>
+        <button class="rounded-xl bg-slate-900 px-3 py-2 text-xs font-semibold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200" data-close="true">Fechar</button>
+      </div>
+
+      <form id="projectForm" class="mt-4 grid gap-4">
+        <input type="hidden" id="projectId" />
+        <div class="grid gap-4 md:grid-cols-2">
+          <div>
+            <label class="text-sm font-medium" for="projectTitle">Título</label>
+            <input id="projectTitle" class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-indigo-100 dark:border-slate-800 dark:bg-slate-950 dark:focus:ring-indigo-950" placeholder="Ex.: Dashboard de Vendas" required />
+          </div>
+          <div>
+            <label class="text-sm font-medium" for="projectLink">Link (opcional)</label>
+            <input id="projectLink" class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-indigo-100 dark:border-slate-800 dark:bg-slate-950 dark:focus:ring-indigo-950" placeholder="https://..." />
+          </div>
+        </div>
+        <div>
+          <label class="text-sm font-medium" for="projectDesc">Descrição curta</label>
+          <textarea id="projectDesc" rows="3" class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-indigo-100 dark:border-slate-800 dark:bg-slate-950 dark:focus:ring-indigo-950" placeholder="Problema → abordagem → resultado" required></textarea>
+        </div>
+        <div>
+          <label class="text-sm font-medium" for="projectTags">Tags (separadas por vírgula)</label>
+          <input id="projectTags" class="mt-1 w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-indigo-100 dark:border-slate-800 dark:bg-slate-950 dark:focus:ring-indigo-950" placeholder="IA, Python, SQL" />
+        </div>
+        <div class="flex flex-wrap justify-end gap-2">
+          <button id="projectDelete" type="button" class="hidden rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-sm font-semibold text-rose-700 hover:bg-rose-100 dark:border-rose-900/40 dark:bg-rose-950/40 dark:text-rose-200">Excluir</button>
+          <button class="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500" type="submit">Salvar projeto</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // =========================
+    // Dados do portfólio (base do Agente)
+    // =========================
+    const profile = {
+      name: "Celcino Caldeira",
+      headline: "Tecnólogo em Análise e Desenvolvimento de Sistemas • Conhecimento em IA e Análise de Dados",
+      summary: "Formado em Análise e Desenvolvimento de Sistemas, com foco em construir soluções de software e projetos orientados a dados. Tenho conhecimento em IA e análise de dados, buscando aplicar automação, métricas e boas práticas para gerar resultados claros.",
+      education: [
+        {
+          title: "Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas",
+          level: "Tecnólogo",
+          highlights: ["Engenharia de software", "Algoritmos", "Banco de dados", "Construção de aplicações"],
+        }
+      ],
+      focusAreas: ["Inteligência Artificial", "Análise de Dados", "Desenvolvimento de Sistemas"],
+      contact: {
+        email: "celcino.caldeira@exemplo.com", // Troque pelo e-mail real
+        linkedin: "https://www.linkedin.com/in/seu-link", // Troque pelo link real
+        github: "https://github.com/seu-usuario" // Troque pelo link real
+      }
+    };
+
+    const DEFAULT_STACK = [
+      "Python",
+      "SQL",
+      "Power BI / Visualização",
+      "Excel",
+      "JavaScript",
+      "HTML & CSS",
+      "APIs REST",
+      "Git & GitHub",
+      "Pandas / EDA",
+      "Noções de ML"
+    ];
+
+    const DEFAULT_PROJECTS = [
+      {
+        id: crypto.randomUUID(),
+        title: "Análise de Dados — Indicadores de Negócio",
+        desc: "Pipeline de dados (limpeza → EDA → KPIs) para apoiar decisão. Entrega com dashboard e narrativa do insight.",
+        link: "",
+        tags: ["Análise de Dados", "SQL", "Dashboard"]
+      },
+      {
+        id: crypto.randomUUID(),
+        title: "Assistente Local — FAQ do Portfólio",
+        desc: "Agente em JavaScript para responder perguntas sobre perfil, habilidades e projetos usando regras e contexto do site.",
+        link: "",
+        tags: ["IA (conceitos)", "JavaScript", "UX"]
+      }
+    ];
+
+    // =========================
+    // Utilitários
+    // =========================
+    const $ = (sel, el=document) => el.querySelector(sel);
+    const $$ = (sel, el=document) => Array.from(el.querySelectorAll(sel));
+
+    function normalizeText(s) {
+      return (s || "")
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9\s@._-]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function escapeHtml(str) {
+      return (str || "").replace(/[&<>"']/g, (m) => ({
+        '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#039;'
+      }[m]));
+    }
+
+    function tryCopy(text) {
+      return navigator.clipboard?.writeText(text)
+        .then(() => true)
+        .catch(() => false);
+    }
+
+    function formatList(items) {
+      return items.map(x => `• ${x}`).join("\n");
+    }
+
+    // =========================
+    // Tema
+    // =========================
+    const THEME_KEY = "cc_theme";
+    function applyTheme(theme) {
+      const root = document.documentElement;
+      if (theme === 'dark') root.classList.add('dark');
+      else root.classList.remove('dark');
+      localStorage.setItem(THEME_KEY, theme);
+      $('#themeIcon').textContent = theme === 'dark' ? '◑' : '◐';
+    }
+
+    const savedTheme = localStorage.getItem(THEME_KEY);
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    applyTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
+
+    $('#themeBtn').addEventListener('click', () => {
+      const isDark = document.documentElement.classList.contains('dark');
+      applyTheme(isDark ? 'light' : 'dark');
+    });
+
+    // =========================
+    // Stack (localStorage)
+    // =========================
+    const STACK_KEY = "cc_stack";
+    function getStack() {
+      const raw = localStorage.getItem(STACK_KEY);
+      if (!raw) return [...DEFAULT_STACK];
+      try {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed) && parsed.length) return parsed;
+      } catch {}
+      return [...DEFAULT_STACK];
+    }
+
+    function setStack(items) {
+      const cleaned = items
+        .map(s => (s || '').trim())
+        .filter(Boolean)
+        .slice(0, 30);
+      localStorage.setItem(STACK_KEY, JSON.stringify(cleaned));
+      renderStack();
+    }
+
+    function renderStack() {
+      const stack = getStack();
+      const wrap = $('#stackBadges');
+      wrap.innerHTML = stack.map(s =>
+        `<span class="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200">${escapeHtml(s)}</span>`
+      ).join('');
+    }
+
+    renderStack();
+
+    // Stack modal handlers
+    function openModal(modalEl) {
+      modalEl.classList.remove('hidden');
+      modalEl.classList.add('fade-in');
+      document.body.classList.add('overflow-hidden');
+    }
+    function closeModal(modalEl) {
+      modalEl.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    $('#editStackBtn').addEventListener('click', () => {
+      $('#stackTextarea').value = getStack().join(', ');
+      openModal($('#stackModal'));
+      setTimeout(() => $('#stackTextarea').focus(), 50);
+    });
+
+    $('#stackSave').addEventListener('click', () => {
+      const items = $('#stackTextarea').value.split(',');
+      setStack(items);
+      closeModal($('#stackModal'));
+    });
+
+    $('#stackReset').addEventListener('click', () => {
+      localStorage.removeItem(STACK_KEY);
+      $('#stackTextarea').value = DEFAULT_STACK.join(', ');
+      renderStack();
+    });
+
+    // =========================
+    // Projetos (localStorage)
+    // =========================
+    const PROJECTS_KEY = "cc_projects";
+    function getProjects() {
+      const raw = localStorage.getItem(PROJECTS_KEY);
+      if (!raw) return [...DEFAULT_PROJECTS];
+      try {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed) && parsed.length) return parsed;
+      } catch {}
+      return [...DEFAULT_PROJECTS];
+    }
+
+    function saveProjects(projects) {
+      localStorage.setItem(PROJECTS_KEY, JSON.stringify(projects));
+      renderProjects();
+    }
+
+    function badge(tag) {
+      return `<span class="rounded-full border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-semibold text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200">${escapeHtml(tag)}</span>`;
+    }
+
+    function renderProjects() {
+      const grid = $('#projectsGrid');
+      const projects = getProjects();
+      grid.innerHTML = projects.map(p => {
+        const link = p.link ? `<a class="text-indigo-700 hover:underline dark:text-indigo-300" href="${escapeHtml(p.link)}" target="_blank" rel="noreferrer">Abrir link</a>` : `<span class="text-slate-500 dark:text-slate-400">Sem link</span>`;
+        return `
+          <article class="rounded-3xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-950">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="text-lg font-semibold">${escapeHtml(p.title)}</h3>
+                <p class="mt-2 text-sm text-slate-700 dark:text-slate-300">${escapeHtml(p.desc)}</p>
+              </div>
+              <button class="editProject rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950 dark:hover:bg-slate-900" data-id="${escapeHtml(p.id)}">Editar</button>
+            </div>
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-wrap gap-2">${(p.tags || []).slice(0,8).map(badge).join('')}</div>
+              <div class="text-sm">${link}</div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      $$('.editProject').forEach(btn => btn.addEventListener('click', () => openProjectModal(btn.dataset.id)));
+    }
+
+    renderProjects();
+
+    function openProjectModal(id=null) {
+      const projects = getProjects();
+      const existing = id ? projects.find(p => p.id === id) : null;
+
+      $('#projectId').value = existing?.id || "";
+      $('#projectTitle').value = existing?.title || "";
+      $('#projectDesc').value = existing?.desc || "";
+      $('#projectLink').value = existing?.link || "";
+      $('#projectTags').value = (existing?.tags || []).join(', ');
+
+      const del = $('#projectDelete');
+      if (existing) {
+        del.classList.remove('hidden');
+      } else {
+        del.classList.add('hidden');
+      }
+
+      openModal($('#projectModal'));
+      setTimeout(() => $('#projectTitle').focus(), 50);
+    }
+
+    $('#addProjectBtn').addEventListener('click', () => openProjectModal(null));
+
+    $('#projectForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const id = $('#projectId').value || crypto.randomUUID();
+      const projects = getProjects();
+
+      const next = {
+        id,
+        title: $('#projectTitle').value.trim(),
+        desc: $('#projectDesc').value.trim(),
+        link: $('#projectLink').value.trim(),
+        tags: $('#projectTags').value.split(',').map(s => s.trim()).filter(Boolean)
+      };
+
+      const idx = projects.findIndex(p => p.id === id);
+      if (idx >= 0) projects[idx] = next;
+      else projects.unshift(next);
+
+      saveProjects(projects);
+      closeModal($('#projectModal'));
+    });
+
+    $('#projectDelete').addEventListener('click', () => {
+      const id = $('#projectId').value;
+      if (!id) return;
+      const projects = getProjects().filter(p => p.id !== id);
+      saveProjects(projects);
+      closeModal($('#projectModal'));
+    });
+
+    // =========================
+    // Fechar modais/overlay ao clicar fora
+    // =========================
+    function wireOverlayClose(containerSel) {
+      const el = $(containerSel);
+      el.addEventListener('click', (e) => {
+        const close = e.target?.dataset?.close === 'true';
+        if (close) closeModal(el);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !el.classList.contains('hidden')) closeModal(el);
+      });
+    }
+
+    wireOverlayClose('#stackModal');
+    wireOverlayClose('#projectModal');
+
+    // =========================
+    // Contato
+    // =========================
+    function buildReadyText() {
+      const stack = getStack();
+      return `Olá! Eu sou ${profile.name}. Sou formado em Análise e Desenvolvimento de Sistemas, com conhecimento em IA e Análise de Dados. Tenho interesse em atuar com desenvolvimento e projetos orientados a dados. Principais ferramentas/competências: ${stack.slice(0, 8).join(', ')}.`;
+    }
+
+    function renderReadyText() {
+      $('#readyText').textContent = buildReadyText();
+    }
+
+    renderReadyText();
+
+    $('#copyReadyText').addEventListener('click', async () => {
+      const ok = await tryCopy(buildReadyText());
+      toast(ok ? 'Texto pronto copiado.' : 'Não foi possível copiar.');
+    });
+
+    $('#copyContact').addEventListener('click', async () => {
+      const nome = $('#nome').value.trim() || "(Seu nome)";
+      const email = $('#email').value.trim() || "(Seu e-mail)";
+      const msg = $('#mensagem').value.trim() || "Olá, Celcino! Gostaria de conversar sobre uma oportunidade.";
+      const composed = `Nome: ${nome}\nE-mail: ${email}\n\nMensagem:\n${msg}`;
+      const ok = await tryCopy(composed);
+      toast(ok ? 'Mensagem copiada.' : 'Não foi possível copiar.');
+    });
+
+    $('#contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nome = $('#nome').value.trim() || "";
+      const email = $('#email').value.trim() || "";
+      const msg = $('#mensagem').value.trim() || "";
+
+      const to = profile.contact.email;
+      const subject = encodeURIComponent(`Contato via Portfólio — ${nome || 'Visitante'}`);
+      const body = encodeURIComponent(`Olá, Celcino!\n\n${msg}\n\n—\nNome: ${nome}\nE-mail: ${email}`);
+      const href = `mailto:${encodeURIComponent(to)}?subject=${subject}&body=${body}`;
+
+      $('#contactHint').textContent = `Abrindo seu app de e-mail para: ${to}. (Edite o e-mail no código para o endereço real.)`;
+      window.location.href = href;
+    });
+
+    // =========================
+    // Toast
+    // =========================
+    let toastTimer;
+    function toast(text) {
+      clearTimeout(toastTimer);
+      let el = $('#toast');
+      if (!el) {
+        el = document.createElement('div');
+        el.id = 'toast';
+        el.className = 'fixed bottom-5 left-1/2 z-[60] w-[min(520px,92vw)] -translate-x-1/2 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-sm text-slate-800 shadow-soft dark:border-slate-800 dark:bg-slate-950 dark:text-slate-100';
+        document.body.appendChild(el);
+      }
+      el.textContent = text;
+      el.classList.remove('hidden');
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+    }
+
+    // =========================
+    // Pitch
+    // =========================
+    function buildPitch() {
+      const stack = getStack();
+      const focus = profile.focusAreas.join(', ');
+      return `Olá! Eu sou ${profile.name}. Sou tecnólogo em Análise e Desenvolvimento de Sistemas e tenho conhecimento em ${focus}. Eu gosto de transformar dados em decisões e automatizar rotinas com soluções simples e bem documentadas. Hoje minhas ferramentas principais incluem ${stack.slice(0, 6).join(', ')}. Estou buscando uma oportunidade para contribuir em projetos reais e evoluir junto com o time.`;
+    }
+
+    $('#copyPitch').addEventListener('click', async () => {
+      const ok = await tryCopy(buildPitch());
+      toast(ok ? 'Pitch copiado.' : 'Não foi possível copiar.');
+    });
+
+    // =========================
+    // Agente de Portfólio (chat local)
+    // =========================
+    const agent = {
+      memory: {
+        lastTopic: null,
+      },
+      greet() {
+        return `Oi! Eu sou o Agente do portfólio do ${profile.name}.\n\nPosso te ajudar com:\n${formatList([
+          'Resumo do perfil (1 a 5 linhas)',
+          'Habilidades (IA, dados e dev)',
+          'Lista de projetos e como apresentá-los',
+          'Texto para e-mail/linkedin',
+          'Como entrar em contato'
+        ])}`;
+      },
+      intents: [
+        {
+          name: 'resumo',
+          keywords: ['resumo','bio','apresentacao','apresentar','sobre voce','quem e voce','perfil','pitch'],
+          handler: (q) => {
+            agent.memory.lastTopic = 'resumo';
+            const short = /1\s*linha|uma\s*linha|bem\s*curto|curto/.test(q);
+            const three = /3\s*linhas|tres\s*linhas/.test(q);
+            const five = /5\s*linhas|cinco\s*linhas/.test(q);
+
+            if (short) {
+              return `${profile.name} — tecnólogo em ADS com conhecimento em IA e análise de dados, focado em soluções práticas e orientadas a métricas.`;
+            }
+            if (three) {
+              return `${profile.name} é tecnólogo em Análise e Desenvolvimento de Sistemas.\nTem conhecimento em IA e análise de dados, com foco em soluções práticas e bem documentadas.\nBusca oportunidades para aplicar automação e insights de dados em problemas reais.`;
+            }
+            if (five) {
+              return `${profile.name} é formado em Análise e Desenvolvimento de Sistemas (tecnólogo).\nPossui conhecimento em Inteligência Artificial e Análise de Dados.\nGosta de organizar pipelines (dados → lógica → entrega) e documentar o processo.\nPrioriza clareza: problema, métrica e resultado.\nBusca oportunidade para crescer como júnior/estágio e gerar impacto no time.`;
+            }
+
+            return profile.summary;
+          }
+        },
+        {
+          name: 'habilidades',
+          keywords: ['habilidade','skills','stack','ferramenta','tecnologia','ia','inteligencia artificial','dados','analise de dados','sql','python','power bi','excel','pandas'],
+          handler: (q) => {
+            agent.memory.lastTopic = 'habilidades';
+            const stack = getStack();
+            const focus = profile.focusAreas;
+            const wantsIA = /\bia\b|inteligencia artificial|machine learning|ml/.test(q);
+            const wantsData = /dados|analise|kpi|dashboard|bi|sql/.test(q);
+
+            let msg = `Principais áreas: ${focus.join(' • ')}.\n\nStack atual (editável):\n${formatList(stack.slice(0, 12))}`;
+
+            if (wantsIA) {
+              msg += `\n\nEm IA, posso contribuir com: entendimento de problema, preparação de dados, escolha de abordagem (classificação/regressão), validação e comunicação do resultado.`;
+            }
+            if (wantsData) {
+              msg += `\n\nEm dados, foco em: limpeza, EDA, definição de KPIs e visualização (storytelling).`;
+            }
+            return msg;
+          }
+        },
+        {
+          name: 'projetos',
+          keywords: ['projeto','projetos','portfolio','case','cases','github','demo'],
+          handler: (q) => {
+            agent.memory.lastTopic = 'projetos';
+            const projects = getProjects();
+            if (!projects.length) return 'Ainda não há projetos cadastrados. Você pode adicionar na seção “Projetos”.';
+
+            const compact = /curto|curta|resumido|lista|bullet/.test(q);
+            if (compact) {
+              return `Projetos do portfólio:\n${projects.map(p => `• ${p.title} — ${p.desc}`).join('\n')}`;
+            }
+
+            const detailed = projects.map((p, i) => {
+              const tags = (p.tags || []).length ? `Tags: ${(p.tags || []).join(', ')}` : 'Sem tags';
+              const link = p.link ? `Link: ${p.link}` : 'Link: (não informado)';
+              return `${i+1}) ${p.title}\n${p.desc}\n${tags}\n${link}`;
+            }).join('\n\n');
+            return detailed;
+          }
+        },
+        {
+          name: 'formacao',
+          keywords: ['formacao','curso','faculdade','tecnologo','graduacao','estudo','estudos'],
+          handler: () => {
+            agent.memory.lastTopic = 'formacao';
+            const edu = profile.education[0];
+            return `Formação: ${edu.title} (${edu.level}).\nDestaques: ${edu.highlights.join(', ')}.`;
+          }
+        },
+        {
+          name: 'contato',
+          keywords: ['contato','email','e-mail','linkedin','github','falar','mensagem'],
+          handler: (q) => {
+            agent.memory.lastTopic = 'contato';
+            const c = profile.contact;
+            const wantsMail = /email|e-mail/.test(q);
+            const wantsLinks = /linkedin|github|link/.test(q);
+
+            let msg = `Você pode entrar em contato por e-mail: ${c.email}.`;
+            if (wantsLinks) msg += `\nLinks: LinkedIn ${c.linkedin} | GitHub ${c.github}.`;
+            if (wantsMail) msg += `\nSe quiser, peça: “crie um e-mail curto para vaga júnior” e eu gero um modelo.`;
+            return msg;
+          }
+        },
+        {
+          name: 'email_modelo',
+          keywords: ['crie um e-mail','criar email','email curto','mensagem linkedin','mensagem curta','vaga','júnior','junior','estagio','recrutador'],
+          handler: (q) => {
+            agent.memory.lastTopic = 'email';
+            const isLinkedIn = /linkedin/.test(q);
+            const role = /estagio|estágio/.test(q) ? 'estágio' : 'vaga júnior';
+            const projects = getProjects();
+            const proof = projects[0]?.title ? `Tenho um projeto recente: “${projects[0].title}”. ` : '';
+            const stack = getStack();
+
+            if (isLinkedIn) {
+              return `Mensagem (LinkedIn) — ${role}:\n\nOlá! Tudo bem? Sou ${profile.name}, tecnólogo em ADS com conhecimento em IA e análise de dados. ${proof}Tenho familiaridade com ${stack.slice(0,5).join(', ')}.\n\nGostaria de me candidatar/entender melhor a oportunidade. Posso enviar meu portfólio e conversar em um horário que for melhor. Obrigado!`;
+            }
+
+            return `E-mail curto — ${role}:\n\nAssunto: Candidatura — ${role} (ADS • IA • Dados)\n\nOlá, tudo bem?\n\nSou ${profile.name}, formado em Análise e Desenvolvimento de Sistemas, com conhecimento em IA e análise de dados. ${proof}Tenho experiência em organizar dados, criar métricas e entregar soluções bem documentadas.\n\nPosso enviar meu portfólio/CV e conversar sobre como posso contribuir.\n\nAtenciosamente,\n${profile.name}`;
+          }
+        },
+        {
+          name: 'ajuda',
+          keywords: ['ajuda','o que voce faz','comandos','opcoes','opções'],
+          handler: () => agent.greet()
+        }
+      ],
+      respond(input) {
+        const q = normalizeText(input);
+        if (!q) return 'Me diga o que você quer saber (ex.: “resumo”, “habilidades”, “projetos”).';
+
+        // Placar por keyword
+        let best = { score: 0, intent: null };
+        for (const intent of agent.intents) {
+          let score = 0;
+          for (const k of intent.keywords) {
+            const kk = normalizeText(k);
+            if (!kk) continue;
+            // match por palavra ou frase
+            if (q.includes(kk)) score += Math.max(2, Math.min(8, kk.length / 3));
+            // bônus por termo exato isolado
+            const re = new RegExp(`(^|\\s)${kk.replace(/[.*+?^${}()|[\\]\\]/g, '\\$&')}(\\s|$)`);
+            if (re.test(q)) score += 2;
+          }
+          // Heurísticas extras
+          if (intent.name === 'email_modelo' && (q.includes('email') || q.includes('e-mail') || q.includes('mensagem'))) score += 3;
+          if (intent.name === 'habilidades' && (q.includes('ia') || q.includes('dados'))) score += 2;
+
+          if (score > best.score) best = { score, intent };
+        }
+
+        if (best.intent && best.score >= 3) {
+          return best.intent.handler(q);
+        }
+
+        // fallback com sugestões
+        const suggestions = [
+          'Faça um resumo em 3 linhas',
+          'Quais são suas habilidades principais?',
+          'Liste os projetos com descrição curta',
+          'Crie um e-mail curto para vaga júnior',
+          'Como posso entrar em contato?'
+        ];
+        return `Não peguei totalmente. Você pode perguntar assim:\n${formatList(suggestions)}`;
+      }
+    };
+
+    function addMessage(role, text) {
+      const wrap = $('#agentMessages');
+      const isUser = role === 'user';
+      const bubble = document.createElement('div');
+      bubble.className = `mb-3 flex ${isUser ? 'justify-end' : 'justify-start'}`;
+      const inner = document.createElement('div');
+      inner.className = `max-w-[85%] whitespace-pre-wrap rounded-2xl px-3 py-2 text-sm shadow-sm ${
+        isUser
+          ? 'bg-indigo-600 text-white'
+          : 'border border-slate-200 bg-white text-slate-800 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-100'
+      }`;
+      inner.textContent = text;
+      bubble.appendChild(inner);
+      wrap.appendChild(bubble);
+      wrap.scrollTop = wrap.scrollHeight;
+    }
+
+    function agentReset() {
+      $('#agentMessages').innerHTML = '';
+      agent.memory.lastTopic = null;
+      addMessage('assistant', agent.greet());
+    }
+
+    // Open/close drawer
+    const agentOverlay = $('#agentOverlay');
+    function openAgent() {
+      agentOverlay.classList.remove('hidden');
+      agentOverlay.classList.add('fade-in');
+      document.body.classList.add('overflow-hidden');
+      if (!$('#agentMessages').children.length) agentReset();
+      setTimeout(() => $('#agentInput').focus(), 50);
+    }
+    function closeAgent() {
+      agentOverlay.classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    $('#agentFab').addEventListener('click', openAgent);
+    $('#openAgentTop').addEventListener('click', openAgent);
+    $('#openAgentHero').addEventListener('click', openAgent);
+    $('#askAgentForEmail').addEventListener('click', () => {
+      openAgent();
+      queueMicrotask(() => {
+        $('#agentInput').value = 'Crie um e-mail curto para vaga júnior';
+        $('#agentForm').dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
+      });
+    });
+
+    $('#agentClose').addEventListener('click', closeAgent);
+    $('#agentReset').addEventListener('click', agentReset);
+
+    agentOverlay.addEventListener('click', (e) => {
+      if (e.target?.dataset?.close === 'true') closeAgent();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !agentOverlay.classList.contains('hidden')) closeAgent();
+    });
+
+    // Chips
+    function wireChips() {
+      $$('.agent-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const q = btn.dataset.q;
+          openAgent();
+          setTimeout(() => {
+            $('#agentInput').value = q;
+            $('#agentForm').dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
+          }, 60);
+        });
+      });
+    }
+    wireChips();
+
+    // Agent form
+    $('#agentForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = $('#agentInput');
+      const text = input.value.trim();
+      if (!text) return;
+      addMessage('user', text);
+      input.value = '';
+
+      // Simula "pensando" sem prometer IA externa
+      setTimeout(() => {
+        const answer = agent.respond(text);
+        addMessage('assistant', answer);
+      }, 250);
+    });
+
+    // =========================
+    // Atualizações reativas do texto pronto e do agente
+    // =========================
+    // Re-render quando stack/projetos mudam
+    const _setStack = setStack;
+    setStack = function(items) {
+      _setStack(items);
+      renderReadyText();
+    }
+
+    const _saveProjects = saveProjects;
+    saveProjects = function(projects) {
+      _saveProjects(projects);
+      // nada extra por enquanto
+    }
+
+    // =========================
+    // Ano
+    // =========================
+    $('#year').textContent = new Date().getFullYear();
+
+    // =========================
+    // Pequenos ajustes: foco e orientação
+    // =========================
+    // Aviso caso e-mail padrão não seja alterado
+    if (profile.contact.email.includes('@exemplo.com')) {
+      $('#contactHint').textContent = '⚠️ Edite o e-mail no código (profile.contact.email) para o seu endereço real.';
+    }
+  </script>
+</body>
+</html>
